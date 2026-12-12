@@ -346,6 +346,7 @@ footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--rule);
           '<div class="pcgrid">' + d.postcards.map(function (p) { return '<figure><img src="' + src('images/' + p.image) + '" alt="' + esc(p.alt_text_en) + '" loading="lazy"></figure>'; }).join('') + '</div>' +
           (d.postcard_link ? '<a class="btn" href="' + esc(d.postcard_link) + '" target="_blank" rel="noopener">Get the postcard set · 엽서 세트 보기</a>' : '') + '</section>' : '') +
         '<div class="buy"><a class="btn" href="' + esc(d.buy_link) + '" target="_blank" rel="noopener">Read the full book · 책 보기</a>' +
+          (d.audiobook_link ? '<a class="btn" href="' + esc(d.audiobook_link) + '" target="_blank" rel="noopener">Listen to the audiobook · 오디오북 듣기</a>' : '') +
         '<p>The full essay, verses and photographs are in the book. 에세이 전문과 시구, 전체 사진은 책에서 만나실 수 있습니다.</p></div>';
       app.innerHTML = html;
       Array.prototype.forEach.call(app.querySelectorAll('audio'), function (a) {
