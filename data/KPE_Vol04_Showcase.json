@@ -260,5 +260,48 @@
       "episode_en": "Episode 04 — Snow Blossoms",
       "episode_kr": "이야기 04 — 눈꽃"
     }
-  ]
+  ],
+  "postcards": [
+    {
+      "card": 1,
+      "slot": "S1",
+      "image": "KPE_Vol04_Postcard_1.jpg",
+      "alt_text_en": "A figure beyond a red umbrella under snow-laden branches",
+      "alt_text_kr": "눈 무겁게 얹힌 가지 아래, 붉은 우산 너머 한 사람",
+      "photo_global_id": "KPE-V04-P018"
+    },
+    {
+      "card": 2,
+      "slot": "S2",
+      "image": "KPE_Vol04_Postcard_2.jpg",
+      "alt_text_en": "Snow on a tiled roof end capped by a dark ornament",
+      "alt_text_kr": "검은 장식이 얹힌 기와 지붕 끝에 쌓인 눈",
+      "photo_global_id": "KPE-V04-P020"
+    },
+    {
+      "card": 3,
+      "slot": "S3",
+      "image": "KPE_Vol04_Postcard_3.jpg",
+      "alt_text_en": "Thick snow piled on the tiled eave of a hanok",
+      "alt_text_kr": "한옥 기와 처마에 두껍게 쌓인 눈",
+      "photo_global_id": "KPE-V04-P016"
+    },
+    {
+      "card": 4,
+      "slot": "S4",
+      "image": "KPE_Vol04_Postcard_4.jpg",
+      "alt_text_en": "Hanok houses beneath a snow-laden pine forest",
+      "alt_text_kr": "눈을 인 소나무 숲 아래 한옥들",
+      "photo_global_id": "KPE-V04-P028"
+    },
+    {
+      "card": 5,
+      "slot": "S6",
+      "image": "KPE_Vol04_Postcard_5.jpg",
+      "alt_text_en": "Bright red berries laden with fresh snow",
+      "alt_text_kr": "갓 내린 눈을 인 새빨간 열매",
+      "photo_global_id": "KPE-V04-P029"
+    }
+  ],
+  "postcard_link": ""
 }

@@ -255,5 +255,48 @@
       "episode_en": "Episode 04 — Humility",
       "episode_kr": "이야기 04 — 하심"
     }
-  ]
+  ],
+  "postcards": [
+    {
+      "card": 1,
+      "slot": "S1",
+      "image": "KPE_Vol13_Postcard_1.jpg",
+      "alt_text_en": "New growth on a cut branch stump",
+      "alt_text_kr": "잘린 가지 그루터기에 돋은 새순",
+      "photo_global_id": "KPE-V13-P008"
+    },
+    {
+      "card": 2,
+      "slot": "S2",
+      "image": "KPE_Vol13_Postcard_2.jpg",
+      "alt_text_en": "A stepping-stone path winding up a wooded hillside",
+      "alt_text_kr": "숲 비탈을 굽이도는 디딤돌 길",
+      "photo_global_id": "KPE-V13-P019"
+    },
+    {
+      "card": 3,
+      "slot": "S3",
+      "image": "KPE_Vol13_Postcard_3.jpg",
+      "alt_text_en": "Colourful lotus lanterns hung above the temple courtyard",
+      "alt_text_kr": "절집 마당 위에 걸린 색색의 연등",
+      "photo_global_id": "KPE-V13-P015"
+    },
+    {
+      "card": 4,
+      "slot": "S4",
+      "image": "KPE_Vol13_Postcard_4.jpg",
+      "alt_text_en": "A green temple door and window mirroring colourful lanterns",
+      "alt_text_kr": "색색의 연등이 비친 초록 법당 문과 창",
+      "photo_global_id": "KPE-V13-P014"
+    },
+    {
+      "card": 5,
+      "slot": "S6",
+      "image": "KPE_Vol13_Postcard_5.jpg",
+      "alt_text_en": "A temple hall window reflecting rows of lotus lanterns",
+      "alt_text_kr": "연등이 줄지어 비친 법당 유리창",
+      "photo_global_id": "KPE-V13-P013"
+    }
+  ],
+  "postcard_link": ""
 }

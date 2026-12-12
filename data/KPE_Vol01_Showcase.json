@@ -235,5 +235,48 @@
       "episode_en": "Episode 04 — Children",
       "episode_kr": "이야기 04 — 아이들"
     }
-  ]
+  ],
+  "postcards": [
+    {
+      "card": 1,
+      "slot": "S1",
+      "image": "KPE_Vol01_Postcard_1.jpg",
+      "alt_text_en": "Green and turning maple leaves seen beyond an open paper door and the wooden veranda",
+      "alt_text_kr": "열린 방문 너머 마루 위로 보이는 초록빛 단풍 나무",
+      "photo_global_id": "KPE-V01-P028"
+    },
+    {
+      "card": 2,
+      "slot": "S2",
+      "image": "KPE_Vol01_Postcard_2.jpg",
+      "alt_text_en": "The tiled roofs and chimney of Yeonggyeongdang seen through a paper door, lanterns hanging from the eave",
+      "alt_text_kr": "방문 너머로 보이는 연경당의 기와지붕과 굴뚝, 처마에 걸린 등",
+      "photo_global_id": "KPE-V01-P017"
+    },
+    {
+      "card": 3,
+      "slot": "S3",
+      "image": "KPE_Vol01_Postcard_3.jpg",
+      "alt_text_en": "An older couple on a pavilion floor photographing Buyongjeong across the pond",
+      "alt_text_kr": "정자 마루에 앉아 연못 건너 부용정을 바라보며 사진 찍는 노부부",
+      "photo_global_id": "KPE-V01-P010"
+    },
+    {
+      "card": 4,
+      "slot": "S4",
+      "image": "KPE_Vol01_Postcard_4.jpg",
+      "alt_text_en": "A soft-focus view over a wooden railing of two blurred figures amid golden foliage",
+      "alt_text_kr": "난간 너머 흐릿하게 담긴 두 사람의 실루엣과 금빛으로 번진 나뭇잎",
+      "photo_global_id": "KPE-V01-P019"
+    },
+    {
+      "card": 5,
+      "slot": "S6",
+      "image": "KPE_Vol01_Postcard_5.jpg",
+      "alt_text_en": "The Gyujanggak halls and tiled roofs reflected upside-down and rippling on the surface of Buyongji pond",
+      "alt_text_kr": "부용지 수면에 거꾸로 비친 규장각의 전각과 기와지붕이 물결에 흔들린다.",
+      "photo_global_id": "KPE-V01-P004"
+    }
+  ],
+  "postcard_link": ""
 }

@@ -230,5 +230,48 @@
       "episode_en": "Episode 04 — Sky",
       "episode_kr": "이야기 04 — 하늘"
     }
-  ]
+  ],
+  "postcards": [
+    {
+      "card": 1,
+      "slot": "S1",
+      "image": "KPE_Vol29_Postcard_1.jpg",
+      "alt_text_en": "An old rusted padlock on a metal gate",
+      "alt_text_kr": "철문에 걸린 녹슨 낡은 자물쇠",
+      "photo_global_id": "KPE-V29-P025"
+    },
+    {
+      "card": 2,
+      "slot": "S2",
+      "image": "KPE_Vol29_Postcard_2.jpg",
+      "alt_text_en": "Pairs of sneakers set side by side",
+      "alt_text_kr": "나란히 놓인 운동화",
+      "photo_global_id": "KPE-V29-P017"
+    },
+    {
+      "card": 3,
+      "slot": "S3",
+      "image": "KPE_Vol29_Postcard_3.jpg",
+      "alt_text_en": "A walker passing beneath a red temple gate",
+      "alt_text_kr": "붉은 절 문 아래를 지나 걸어가는 사람",
+      "photo_global_id": "KPE-V29-P015"
+    },
+    {
+      "card": 4,
+      "slot": "S4",
+      "image": "KPE_Vol29_Postcard_4.jpg",
+      "alt_text_en": "A thick rope silhouetted against bright sunlight",
+      "alt_text_kr": "밝은 햇살을 배경으로 실루엣진 굵은 줄",
+      "photo_global_id": "KPE-V29-P019"
+    },
+    {
+      "card": 5,
+      "slot": "S6",
+      "image": "KPE_Vol29_Postcard_5.jpg",
+      "alt_text_en": "A young pine growing from a granite outcrop",
+      "alt_text_kr": "화강암 바위에서 자라난 어린 소나무",
+      "photo_global_id": "KPE-V29-P024"
+    }
+  ],
+  "postcard_link": ""
 }

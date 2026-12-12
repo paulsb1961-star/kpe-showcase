@@ -235,5 +235,48 @@
       "episode_en": "Episode 04 — Observatory",
       "episode_kr": "이야기 04 — 전망대"
     }
-  ]
+  ],
+  "postcards": [
+    {
+      "card": 1,
+      "slot": "S1",
+      "image": "KPE_Vol26_Postcard_1.jpg",
+      "alt_text_en": "Plumes of silver grass glowing in the sun",
+      "alt_text_kr": "햇빛에 빛나는 억새 이삭",
+      "photo_global_id": "KPE-V26-P013"
+    },
+    {
+      "card": 2,
+      "slot": "S2",
+      "image": "KPE_Vol26_Postcard_2.jpg",
+      "alt_text_en": "Two women walking a path through tall silver grass",
+      "alt_text_kr": "키 큰 억새 사이 길을 걷는 두 여인",
+      "photo_global_id": "KPE-V26-P011"
+    },
+    {
+      "card": 3,
+      "slot": "S3",
+      "image": "KPE_Vol26_Postcard_3.jpg",
+      "alt_text_en": "Children walking a park path among silver grass",
+      "alt_text_kr": "억새 사이 공원 길을 걷는 아이들",
+      "photo_global_id": "KPE-V26-P008"
+    },
+    {
+      "card": 4,
+      "slot": "S4",
+      "image": "KPE_Vol26_Postcard_4.jpg",
+      "alt_text_en": "People posing and photographing among the silver grass",
+      "alt_text_kr": "억새 사이에서 포즈를 취하고 사진 찍는 사람들",
+      "photo_global_id": "KPE-V26-P015"
+    },
+    {
+      "card": 5,
+      "slot": "S6",
+      "image": "KPE_Vol26_Postcard_5.jpg",
+      "alt_text_en": "A couple on a bench under a parasol at the overlook",
+      "alt_text_kr": "전망대의 파라솔 아래 벤치에 앉은 연인",
+      "photo_global_id": "KPE-V26-P017"
+    }
+  ],
+  "postcard_link": ""
 }

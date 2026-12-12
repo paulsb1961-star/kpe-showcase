@@ -265,5 +265,48 @@
       "episode_en": "Episode 04 — Sculpture Park",
       "episode_kr": "이야기 04 — 조각공원"
     }
-  ]
+  ],
+  "postcards": [
+    {
+      "card": 1,
+      "slot": "S1",
+      "image": "KPE_Vol20_Postcard_1.jpg",
+      "alt_text_en": "White structural lines against a clear blue sky",
+      "alt_text_kr": "맑은 파란 하늘을 배경으로 한 흰 구조물 선",
+      "photo_global_id": "KPE-V20-P008"
+    },
+    {
+      "card": 2,
+      "slot": "S2",
+      "image": "KPE_Vol20_Postcard_2.jpg",
+      "alt_text_en": "A blue sky above the edge of a white railing",
+      "alt_text_kr": "흰 난간 가장자리 위의 파란 하늘",
+      "photo_global_id": "KPE-V20-P028"
+    },
+    {
+      "card": 3,
+      "slot": "S3",
+      "image": "KPE_Vol20_Postcard_3.jpg",
+      "alt_text_en": "White pergola beams arcing against a pale sky",
+      "alt_text_kr": "옅은 하늘을 배경으로 아치를 그리는 흰 파고라 보",
+      "photo_global_id": "KPE-V20-P004"
+    },
+    {
+      "card": 4,
+      "slot": "S4",
+      "image": "KPE_Vol20_Postcard_4.jpg",
+      "alt_text_en": "A person walking across a plaza, casting a long shadow",
+      "alt_text_kr": "긴 그림자를 드리우며 광장을 가로지르는 사람",
+      "photo_global_id": "KPE-V20-P026"
+    },
+    {
+      "card": 5,
+      "slot": "S6",
+      "image": "KPE_Vol20_Postcard_5.jpg",
+      "alt_text_en": "Curved sculptural forms in shadow",
+      "alt_text_kr": "그늘 속 곡선진 조각물 형태",
+      "photo_global_id": "KPE-V20-P015"
+    }
+  ],
+  "postcard_link": ""
 }

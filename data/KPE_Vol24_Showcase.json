@@ -230,5 +230,48 @@
       "episode_en": "Episode 04 — Echo",
       "episode_kr": "이야기 04 — 울림"
     }
-  ]
+  ],
+  "postcards": [
+    {
+      "card": 1,
+      "slot": "S1",
+      "image": "KPE_Vol24_Postcard_1.jpg",
+      "alt_text_en": "Silhouettes of children dancing along the observation deck against a blue sky",
+      "alt_text_kr": "파란 하늘, 전망대 마루를 따라 춤을 추는 아이들의 실루엣",
+      "photo_global_id": "KPE-V24-P010"
+    },
+    {
+      "card": 2,
+      "slot": "S2",
+      "image": "KPE_Vol24_Postcard_2.jpg",
+      "alt_text_en": "Silhouettes of children gathered on the observation deck with N Seoul Tower behind",
+      "alt_text_kr": "뒤에 남산타워를 두고 전망대에 모인 아이들의 실루엣",
+      "photo_global_id": "KPE-V24-P013"
+    },
+    {
+      "card": 3,
+      "slot": "S3",
+      "image": "KPE_Vol24_Postcard_3.jpg",
+      "alt_text_en": "Silhouettes of children playing on the observation deck against a blue sky, N Seoul Tower beyond",
+      "alt_text_kr": "파란 하늘, 저편에 남산타워를 두고 전망대에서 노는 아이들의 실루엣",
+      "photo_global_id": "KPE-V24-P004"
+    },
+    {
+      "card": 4,
+      "slot": "S4",
+      "image": "KPE_Vol24_Postcard_4.jpg",
+      "alt_text_en": "Silhouettes of a few children crouching on the observation deck against the sky",
+      "alt_text_kr": "하늘을 배경으로 전망대에 쪼그린 몇 아이의 실루엣",
+      "photo_global_id": "KPE-V24-P021"
+    },
+    {
+      "card": 5,
+      "slot": "S6",
+      "image": "KPE_Vol24_Postcard_5.jpg",
+      "alt_text_en": "Silhouettes of three children posing on the observation deck",
+      "alt_text_kr": "전망대에서 포즈를 취한 세 아이의 실루엣",
+      "photo_global_id": "KPE-V24-P024"
+    }
+  ],
+  "postcard_link": ""
 }

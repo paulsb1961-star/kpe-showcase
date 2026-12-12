@@ -235,5 +235,48 @@
       "episode_en": "Episode 04 — Namsan",
       "episode_kr": "이야기 04 — 남산"
     }
-  ]
+  ],
+  "postcards": [
+    {
+      "card": 1,
+      "slot": "S1",
+      "image": "KPE_Vol25_Postcard_1.jpg",
+      "alt_text_en": "Faint mountain ridges beyond a person in a bucket hat",
+      "alt_text_kr": "버킷햇을 쓴 사람 너머로 희미한 능선들",
+      "photo_global_id": "KPE-V25-P016"
+    },
+    {
+      "card": 2,
+      "slot": "S2",
+      "image": "KPE_Vol25_Postcard_2.jpg",
+      "alt_text_en": "People leaning on a railing gazing at distant mountains",
+      "alt_text_kr": "먼 산을 바라보며 난간에 기댄 사람들",
+      "photo_global_id": "KPE-V25-P020"
+    },
+    {
+      "card": 3,
+      "slot": "S3",
+      "image": "KPE_Vol25_Postcard_3.jpg",
+      "alt_text_en": "The hazy city below Namsan seen over a railing",
+      "alt_text_kr": "난간 너머로 본, 남산 아래 안개 낀 도시",
+      "photo_global_id": "KPE-V25-P004"
+    },
+    {
+      "card": 4,
+      "slot": "S4",
+      "image": "KPE_Vol25_Postcard_4.jpg",
+      "alt_text_en": "Two teenagers photographing the view from a railing",
+      "alt_text_kr": "난간에서 풍경을 찍는 두 청소년",
+      "photo_global_id": "KPE-V25-P009"
+    },
+    {
+      "card": 5,
+      "slot": "S6",
+      "image": "KPE_Vol25_Postcard_5.jpg",
+      "alt_text_en": "A person in a green hat at the overlook railing",
+      "alt_text_kr": "전망대 난간의 초록 모자를 쓴 사람",
+      "photo_global_id": "KPE-V25-P019"
+    }
+  ],
+  "postcard_link": ""
 }

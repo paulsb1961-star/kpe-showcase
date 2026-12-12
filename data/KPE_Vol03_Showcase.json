@@ -270,5 +270,48 @@
       "episode_en": "Episode 04 — Shadow",
       "episode_kr": "이야기 04 — 그림자"
     }
-  ]
+  ],
+  "postcards": [
+    {
+      "card": 1,
+      "slot": "S1",
+      "image": "KPE_Vol03_Postcard_1.jpg",
+      "alt_text_en": "A curly-haired woman seen from behind, gazing toward a sunlit palace building",
+      "alt_text_kr": "뒤에서 본 곱슬머리 여인, 햇살 든 궁궐 건물을 바라본다",
+      "photo_global_id": "KPE-V03-P016"
+    },
+    {
+      "card": 2,
+      "slot": "S2",
+      "image": "KPE_Vol03_Postcard_2.jpg",
+      "alt_text_en": "Visitors seated on benches under trees, seen across a wooden deck",
+      "alt_text_kr": "나무 마루 너머, 나무 아래 벤치에 앉은 관람객들",
+      "photo_global_id": "KPE-V03-P021"
+    },
+    {
+      "card": 3,
+      "slot": "S3",
+      "image": "KPE_Vol03_Postcard_3.jpg",
+      "alt_text_en": "A dark, blurred form against a pale sky",
+      "alt_text_kr": "옅은 하늘을 배경으로 한 어둡고 흐릿한 형체",
+      "photo_global_id": "KPE-V03-P023"
+    },
+    {
+      "card": 4,
+      "slot": "S4",
+      "image": "KPE_Vol03_Postcard_4.jpg",
+      "alt_text_en": "The tiled-roof hall of Sujeongjeon behind a pine, a hanbok figure crossing the courtyard",
+      "alt_text_kr": "소나무 뒤 수정전의 기와 전각과 마당을 가로지르는 한복 입은 사람",
+      "photo_global_id": "KPE-V03-P009"
+    },
+    {
+      "card": 5,
+      "slot": "S6",
+      "image": "KPE_Vol03_Postcard_5.jpg",
+      "alt_text_en": "People in hanbok coming and going across the Gyeongbokgung courtyard, mountains rising behind",
+      "alt_text_kr": "뒤로 산이 솟은 경복궁 마당을 오가는 한복 입은 사람들",
+      "photo_global_id": "KPE-V03-P004"
+    }
+  ],
+  "postcard_link": ""
 }

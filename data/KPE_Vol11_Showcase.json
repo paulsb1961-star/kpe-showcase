@@ -245,5 +245,48 @@
       "episode_en": "Episode 04 — Survival",
       "episode_kr": "이야기 04 — 생존"
     }
-  ]
+  ],
+  "postcards": [
+    {
+      "card": 1,
+      "slot": "S1",
+      "image": "KPE_Vol11_Postcard_1.jpg",
+      "alt_text_en": "A dark alley lit by a single streetlamp",
+      "alt_text_kr": "가로등 하나가 비추는 어두운 골목길",
+      "photo_global_id": "KPE-V11-P007"
+    },
+    {
+      "card": 2,
+      "slot": "S2",
+      "image": "KPE_Vol11_Postcard_2.jpg",
+      "alt_text_en": "A narrow night alley with a lone figure and a parked motorbike",
+      "alt_text_kr": "세워둔 오토바이와 한 사람이 있는 좁은 밤 골목",
+      "photo_global_id": "KPE-V11-P011"
+    },
+    {
+      "card": 3,
+      "slot": "S3",
+      "image": "KPE_Vol11_Postcard_3.jpg",
+      "alt_text_en": "People passing lit alley shops, apartment lights beyond",
+      "alt_text_kr": "불 밝힌 골목 가게를 지나는 사람들, 그 너머 아파트 불빛",
+      "photo_global_id": "KPE-V11-P009"
+    },
+    {
+      "card": 4,
+      "slot": "S4",
+      "image": "KPE_Vol11_Postcard_4.jpg",
+      "alt_text_en": "A rice-mill shopfront lit at night with a parked motorbike",
+      "alt_text_kr": "오토바이가 세워진, 밤에 불 밝힌 방앗간 가게",
+      "photo_global_id": "KPE-V11-P014"
+    },
+    {
+      "card": 5,
+      "slot": "S6",
+      "image": "KPE_Vol11_Postcard_5.jpg",
+      "alt_text_en": "The back of a stone civil-official figure facing a faint Buddha statue",
+      "alt_text_kr": "희미한 불상을 바라보는 문인석 뒷모습",
+      "photo_global_id": "KPE-V11-P020"
+    }
+  ],
+  "postcard_link": ""
 }

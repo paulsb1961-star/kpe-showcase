@@ -245,5 +245,48 @@
       "episode_en": "Episode 04 — Shadow",
       "episode_kr": "이야기 04 — 그림자"
     }
-  ]
+  ],
+  "postcards": [
+    {
+      "card": 1,
+      "slot": "S1",
+      "image": "KPE_Vol16_Postcard_1.jpg",
+      "alt_text_en": "The bright spring colours of the palace pond, pink blossoms on the far bank",
+      "alt_text_kr": "봄의 궁궐 연못의 화사한 봄빛, 건너편 기슭의 분홍 꽃",
+      "photo_global_id": "KPE-V16-P014"
+    },
+    {
+      "card": 2,
+      "slot": "S2",
+      "image": "KPE_Vol16_Postcard_2.jpg",
+      "alt_text_en": "Colourful spring foliage reflected in the rippled pond",
+      "alt_text_kr": "잔물결 이는 연못에 비친 화사한 봄빛",
+      "photo_global_id": "KPE-V16-P011"
+    },
+    {
+      "card": 3,
+      "slot": "S3",
+      "image": "KPE_Vol16_Postcard_3.jpg",
+      "alt_text_en": "Willows and branches by the palace pond, visitors on the far side",
+      "alt_text_kr": "궁궐 연못가의 버드나무와 가지, 건너편 방문객들",
+      "photo_global_id": "KPE-V16-P015"
+    },
+    {
+      "card": 4,
+      "slot": "S4",
+      "image": "KPE_Vol16_Postcard_4.jpg",
+      "alt_text_en": "Fallen spring petals scattered across the surface of a pond",
+      "alt_text_kr": "연못 수면에 흩어진 봄 꽃잎",
+      "photo_global_id": "KPE-V16-P004"
+    },
+    {
+      "card": 5,
+      "slot": "S6",
+      "image": "KPE_Vol16_Postcard_5.jpg",
+      "alt_text_en": "Fresh green trees by the palace pond path, a figure and a traditional lantern beyond",
+      "alt_text_kr": "궁궐 연못 길가의 연둣빛 나무들, 저편의 사람과 청사초롱",
+      "photo_global_id": "KPE-V16-P008"
+    }
+  ],
+  "postcard_link": ""
 }

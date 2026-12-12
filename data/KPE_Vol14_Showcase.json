@@ -260,5 +260,48 @@
       "episode_en": "Episode 04 — Shadow",
       "episode_kr": "이야기 04 — 그림자"
     }
-  ]
+  ],
+  "postcards": [
+    {
+      "card": 1,
+      "slot": "S1",
+      "image": "KPE_Vol14_Postcard_1.jpg",
+      "alt_text_en": "A weathered red clay wall, its surface peeling",
+      "alt_text_kr": "표면이 벗겨진 풍화된 붉은 흙벽",
+      "photo_global_id": "KPE-V14-P021"
+    },
+    {
+      "card": 2,
+      "slot": "S2",
+      "image": "KPE_Vol14_Postcard_2.jpg",
+      "alt_text_en": "A green-tiled roof ridge in close-up",
+      "alt_text_kr": "청기와 용마루의 근접",
+      "photo_global_id": "KPE-V14-P022"
+    },
+    {
+      "card": 3,
+      "slot": "S3",
+      "image": "KPE_Vol14_Postcard_3.jpg",
+      "alt_text_en": "A dry leaf lying in a sunlit courtyard",
+      "alt_text_kr": "햇살 비치는 마당에 놓인 마른 잎",
+      "photo_global_id": "KPE-V14-P015"
+    },
+    {
+      "card": 4,
+      "slot": "S4",
+      "image": "KPE_Vol14_Postcard_4.jpg",
+      "alt_text_en": "A stone stepping-stone path through dry grass",
+      "alt_text_kr": "마른 풀 사이로 난 디딤돌 길",
+      "photo_global_id": "KPE-V14-P013"
+    },
+    {
+      "card": 5,
+      "slot": "S6",
+      "image": "KPE_Vol14_Postcard_5.jpg",
+      "alt_text_en": "A new green sprout emerging on a mossy surface",
+      "alt_text_kr": "이끼 낀 면에 돋아난 초록 새순",
+      "photo_global_id": "KPE-V14-P010"
+    }
+  ],
+  "postcard_link": ""
 }

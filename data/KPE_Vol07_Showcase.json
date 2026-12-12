@@ -250,5 +250,48 @@
       "episode_en": "Episode 04 — People",
       "episode_kr": "이야기 04 — 사람들"
     }
-  ]
+  ],
+  "postcards": [
+    {
+      "card": 1,
+      "slot": "S1",
+      "image": "KPE_Vol07_Postcard_1.jpg",
+      "alt_text_en": "A tree-lined path in autumn receding into golden light, a distant figure",
+      "alt_text_kr": "금빛 속으로 멀어지는 가을 가로수길, 저편의 한 사람",
+      "photo_global_id": "KPE-V07-P010"
+    },
+    {
+      "card": 2,
+      "slot": "S2",
+      "image": "KPE_Vol07_Postcard_2.jpg",
+      "alt_text_en": "An autumn path among turning trees with a small marker post",
+      "alt_text_kr": "물드는 나무 사이 가을 길과 작은 표지 기둥",
+      "photo_global_id": "KPE-V07-P020"
+    },
+    {
+      "card": 3,
+      "slot": "S3",
+      "image": "KPE_Vol07_Postcard_3.jpg",
+      "alt_text_en": "Two people walking a path lined with golden metasequoia trees",
+      "alt_text_kr": "노란 메타세쿼이아가 늘어선 길을 지나는 두 사람",
+      "photo_global_id": "KPE-V07-P017"
+    },
+    {
+      "card": 4,
+      "slot": "S4",
+      "image": "KPE_Vol07_Postcard_4.jpg",
+      "alt_text_en": "Mossy stone steps strewn with fallen yellow leaves",
+      "alt_text_kr": "노란 낙엽이 흩어진 이끼 낀 돌계단",
+      "photo_global_id": "KPE-V07-P019"
+    },
+    {
+      "card": 5,
+      "slot": "S6",
+      "image": "KPE_Vol07_Postcard_5.jpg",
+      "alt_text_en": "A single yellow ginkgo leaf resting on a wooden post",
+      "alt_text_kr": "나무기둥 위에 놓인 노란 은행잎 하나",
+      "photo_global_id": "KPE-V07-P015"
+    }
+  ],
+  "postcard_link": ""
 }

@@ -230,5 +230,48 @@
       "episode_en": "Episode 04 — Sunset",
       "episode_kr": "이야기 04 — 석양"
     }
-  ]
+  ],
+  "postcards": [
+    {
+      "card": 1,
+      "slot": "S1",
+      "image": "KPE_Vol22_Postcard_1.jpg",
+      "alt_text_en": "A woman with a floral umbrella looking toward the royal tomb",
+      "alt_text_kr": "왕릉을 바라보는 꽃무늬 우산의 여인",
+      "photo_global_id": "KPE-V22-P009"
+    },
+    {
+      "card": 2,
+      "slot": "S2",
+      "image": "KPE_Vol22_Postcard_2.jpg",
+      "alt_text_en": "A person walking down from the base of the shrine",
+      "alt_text_kr": "정자각 기단에서 내려오는 사람",
+      "photo_global_id": "KPE-V22-P021"
+    },
+    {
+      "card": 3,
+      "slot": "S3",
+      "image": "KPE_Vol22_Postcard_3.jpg",
+      "alt_text_en": "Stone civil and military official statues on the tomb mound, cranes beyond",
+      "alt_text_kr": "저편에 크레인이 보이는 능침의 문무석",
+      "photo_global_id": "KPE-V22-P022"
+    },
+    {
+      "card": 4,
+      "slot": "S4",
+      "image": "KPE_Vol22_Postcard_4.jpg",
+      "alt_text_en": "Modern buildings rising beyond the wooded tomb grounds",
+      "alt_text_kr": "숲 우거진 능역 너머로 솟은 현대식 건물",
+      "photo_global_id": "KPE-V22-P030"
+    },
+    {
+      "card": 5,
+      "slot": "S6",
+      "image": "KPE_Vol22_Postcard_5.jpg",
+      "alt_text_en": "The royal tomb silhouetted dark against a setting sun",
+      "alt_text_kr": "해가 지는 하늘을 배경으로 검은 색의 왕릉",
+      "photo_global_id": "KPE-V22-P004"
+    }
+  ],
+  "postcard_link": ""
 }

@@ -240,5 +240,48 @@
       "episode_en": "Episode 04 — People",
       "episode_kr": "이야기 04 — 사람들"
     }
-  ]
+  ],
+  "postcards": [
+    {
+      "card": 1,
+      "slot": "S1",
+      "image": "KPE_Vol17_Postcard_1.jpg",
+      "alt_text_en": "Pink azaleas by the palace pond with visitors",
+      "alt_text_kr": "방문객이 있는 궁궐 연못가 분홍 철쭉",
+      "photo_global_id": "KPE-V17-P008"
+    },
+    {
+      "card": 2,
+      "slot": "S2",
+      "image": "KPE_Vol17_Postcard_2.jpg",
+      "alt_text_en": "Orange autumn maple leaves over the palace pond",
+      "alt_text_kr": "궁궐 연못 위로 드리운 주황 단풍잎",
+      "photo_global_id": "KPE-V17-P010"
+    },
+    {
+      "card": 3,
+      "slot": "S3",
+      "image": "KPE_Vol17_Postcard_3.jpg",
+      "alt_text_en": "Golden ginkgo leaves against a blue autumn sky",
+      "alt_text_kr": "파란 가을 하늘을 배경으로 한 노란 은행잎",
+      "photo_global_id": "KPE-V17-P012"
+    },
+    {
+      "card": 4,
+      "slot": "S4",
+      "image": "KPE_Vol17_Postcard_4.jpg",
+      "alt_text_en": "A branch of yellow ginkgo leaves against a shaded palace hall",
+      "alt_text_kr": "그늘진 전각 배경의 노란 은행잎 가지",
+      "photo_global_id": "KPE-V17-P021"
+    },
+    {
+      "card": 5,
+      "slot": "S6",
+      "image": "KPE_Vol17_Postcard_5.jpg",
+      "alt_text_en": "A small tree growing on a grey tiled roof",
+      "alt_text_kr": "회색 기왓장 지붕 위에 한 그루 작은 나무",
+      "photo_global_id": "KPE-V17-P035"
+    }
+  ],
+  "postcard_link": ""
 }

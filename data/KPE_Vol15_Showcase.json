@@ -245,5 +245,48 @@
       "episode_en": "Episode 04 — Temple",
       "episode_kr": "이야기 04 — 절집"
     }
-  ]
+  ],
+  "postcards": [
+    {
+      "card": 1,
+      "slot": "S1",
+      "image": "KPE_Vol15_Postcard_1.jpg",
+      "alt_text_en": "Golden sunset light settling on the railing of the temple path",
+      "alt_text_kr": "절길 난간에 내려앉은 금빛 노을",
+      "photo_global_id": "KPE-V15-P025"
+    },
+    {
+      "card": 2,
+      "slot": "S2",
+      "image": "KPE_Vol15_Postcard_2.jpg",
+      "alt_text_en": "A rocky valley stream glowing in golden sunset light",
+      "alt_text_kr": "금빛 노을에 물든 바위 계곡의 물줄기",
+      "photo_global_id": "KPE-V15-P024"
+    },
+    {
+      "card": 3,
+      "slot": "S3",
+      "image": "KPE_Vol15_Postcard_3.jpg",
+      "alt_text_en": "A Buddha carved in relief on a sunlit cliff face",
+      "alt_text_kr": "햇빛 든 절벽에 돋을새김된 마애불",
+      "photo_global_id": "KPE-V15-P017"
+    },
+    {
+      "card": 4,
+      "slot": "S4",
+      "image": "KPE_Vol15_Postcard_4.jpg",
+      "alt_text_en": "A person in dark clothes praying before the rock-carved Buddha",
+      "alt_text_kr": "절집 마애불 앞에서 기도하는 검은 옷의 사람",
+      "photo_global_id": "KPE-V15-P020"
+    },
+    {
+      "card": 5,
+      "slot": "S6",
+      "image": "KPE_Vol15_Postcard_5.jpg",
+      "alt_text_en": "A large granite boulder rising above a temple roof against a blue sky",
+      "alt_text_kr": "파란 하늘, 절집 지붕 위로 솟은 큰 화강암 바위",
+      "photo_global_id": "KPE-V15-P004"
+    }
+  ],
+  "postcard_link": ""
 }

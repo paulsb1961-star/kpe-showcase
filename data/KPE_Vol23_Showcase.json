@@ -215,5 +215,48 @@
       "episode_en": "Episode 03 — Autumn Rain",
       "episode_kr": "이야기 03 — 가을비"
     }
-  ]
+  ],
+  "postcards": [
+    {
+      "card": 1,
+      "slot": "S1",
+      "image": "KPE_Vol23_Postcard_1.jpg",
+      "alt_text_en": "A single raindrop about to fall from a reed blind",
+      "alt_text_kr": "발에서 막 떨어지려는 빗방울 하나",
+      "photo_global_id": "KPE-V23-P012"
+    },
+    {
+      "card": 2,
+      "slot": "S2",
+      "image": "KPE_Vol23_Postcard_2.jpg",
+      "alt_text_en": "Raindrops clinging to the fringe of a reed blind",
+      "alt_text_kr": "발 자락에 매달린 빗방울",
+      "photo_global_id": "KPE-V23-P018"
+    },
+    {
+      "card": 3,
+      "slot": "S3",
+      "image": "KPE_Vol23_Postcard_3.jpg",
+      "alt_text_en": "Raindrops clinging to the fringe of a reed blind",
+      "alt_text_kr": "발 자락에 매달린 빗방울",
+      "photo_global_id": "KPE-V23-P018"
+    },
+    {
+      "card": 4,
+      "slot": "S4",
+      "image": "KPE_Vol23_Postcard_4.jpg",
+      "alt_text_en": "A hanji paper sliding door of the hanok centre in the rain",
+      "alt_text_kr": "비 내리는 한옥 센터의 한지 미닫이문",
+      "photo_global_id": "KPE-V23-P027"
+    },
+    {
+      "card": 5,
+      "slot": "S6",
+      "image": "KPE_Vol23_Postcard_5.jpg",
+      "alt_text_en": "A woman with a red umbrella in the hanok courtyard",
+      "alt_text_kr": "한옥 마당의 붉은 우산을 든 여인",
+      "photo_global_id": "KPE-V23-P016"
+    }
+  ],
+  "postcard_link": ""
 }

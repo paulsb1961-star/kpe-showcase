@@ -240,5 +240,48 @@
       "episode_en": "Episode 04 — Guest",
       "episode_kr": "이야기 04 — 손님"
     }
-  ]
+  ],
+  "postcards": [
+    {
+      "card": 1,
+      "slot": "S1",
+      "image": "KPE_Vol30_Postcard_1.jpg",
+      "alt_text_en": "A woman in hanbok by the pond beneath autumn foliage",
+      "alt_text_kr": "단풍 아래 연못가의 한복입은 여인",
+      "photo_global_id": "KPE-V30-P020"
+    },
+    {
+      "card": 2,
+      "slot": "S2",
+      "image": "KPE_Vol30_Postcard_2.jpg",
+      "alt_text_en": "A woman by the pond gazing at the autumn reflections",
+      "alt_text_kr": "연못가에서 가을 반영을 바라보는 여인",
+      "photo_global_id": "KPE-V30-P009"
+    },
+    {
+      "card": 3,
+      "slot": "S3",
+      "image": "KPE_Vol30_Postcard_3.jpg",
+      "alt_text_en": "A man and woman seen from behind looking at the autumn maples",
+      "alt_text_kr": "가을 단풍을 바라보는 남녀의 뒷모습",
+      "photo_global_id": "KPE-V30-P028"
+    },
+    {
+      "card": 4,
+      "slot": "S4",
+      "image": "KPE_Vol30_Postcard_4.jpg",
+      "alt_text_en": "Golden autumn colours rippling in the palace pond",
+      "alt_text_kr": "궁궐 연못에 잔물결로 일렁이는 금빛 가을",
+      "photo_global_id": "KPE-V30-P012"
+    },
+    {
+      "card": 5,
+      "slot": "S6",
+      "image": "KPE_Vol30_Postcard_5.jpg",
+      "alt_text_en": "Autumn colours mirrored in the still pond",
+      "alt_text_kr": "잔잔한 연못에 비친 가을빛",
+      "photo_global_id": "KPE-V30-P019"
+    }
+  ],
+  "postcard_link": ""
 }

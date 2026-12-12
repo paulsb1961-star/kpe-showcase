@@ -255,5 +255,48 @@
       "episode_en": "Episode 04 — Ripples",
       "episode_kr": "이야기 04 — 물결"
     }
-  ]
+  ],
+  "postcards": [
+    {
+      "card": 1,
+      "slot": "S1",
+      "image": "KPE_Vol18_Postcard_1.jpg",
+      "alt_text_en": "A leaf on a slender new shoot against a bright, hazy background",
+      "alt_text_kr": "밝고 희미한 배경의 가는 줄기의 새순에 달린 잎사귀",
+      "photo_global_id": "KPE-V18-P008"
+    },
+    {
+      "card": 2,
+      "slot": "S2",
+      "image": "KPE_Vol18_Postcard_2.jpg",
+      "alt_text_en": "White blossoms among green leaves",
+      "alt_text_kr": "초록 잎 사이의 흰 꽃",
+      "photo_global_id": "KPE-V18-P013"
+    },
+    {
+      "card": 3,
+      "slot": "S3",
+      "image": "KPE_Vol18_Postcard_3.jpg",
+      "alt_text_en": "Two women sharing an umbrella on a green park path",
+      "alt_text_kr": "공원 초록 길에서 우산을 함께 쓴 두 여인",
+      "photo_global_id": "KPE-V18-P015"
+    },
+    {
+      "card": 4,
+      "slot": "S4",
+      "image": "KPE_Vol18_Postcard_4.jpg",
+      "alt_text_en": "Two people on a swing bench overlooking the river beyond a railing",
+      "alt_text_kr": "난간 너머 강을 굽어보는 흔들 의자 두 사람",
+      "photo_global_id": "KPE-V18-P018"
+    },
+    {
+      "card": 5,
+      "slot": "S6",
+      "image": "KPE_Vol18_Postcard_5.jpg",
+      "alt_text_en": "Two elderly people walking a path toward the city skyline",
+      "alt_text_kr": "도심 스카이라인을 향해 길을 걷는 두 노인",
+      "photo_global_id": "KPE-V18-P027"
+    }
+  ],
+  "postcard_link": ""
 }

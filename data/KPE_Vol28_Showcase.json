@@ -230,5 +230,48 @@
       "episode_en": "Episode 04 — Returning Home",
       "episode_kr": "이야기 04 — 귀가"
     }
-  ]
+  ],
+  "postcards": [
+    {
+      "card": 1,
+      "slot": "S1",
+      "image": "KPE_Vol28_Postcard_1.jpg",
+      "alt_text_en": "Long autumn shadows falling across a leaf-strewn path",
+      "alt_text_kr": "낙엽 깔린 길에 길게 드리운 가을 그림자",
+      "photo_global_id": "KPE-V28-P008"
+    },
+    {
+      "card": 2,
+      "slot": "S2",
+      "image": "KPE_Vol28_Postcard_2.jpg",
+      "alt_text_en": "An autumn path climbing through turning trees",
+      "alt_text_kr": "물드는 나무 사이로 올라가는 가을 길",
+      "photo_global_id": "KPE-V28-P015"
+    },
+    {
+      "card": 3,
+      "slot": "S3",
+      "image": "KPE_Vol28_Postcard_3.jpg",
+      "alt_text_en": "A sunlit autumn grove with long shadows and a distant figure",
+      "alt_text_kr": "긴 그림자와 저편의 한 사람이 있는 햇빛 든 가을 숲",
+      "photo_global_id": "KPE-V28-P012"
+    },
+    {
+      "card": 4,
+      "slot": "S4",
+      "image": "KPE_Vol28_Postcard_4.jpg",
+      "alt_text_en": "A single yellow leaf lying on a weathered wooden deck",
+      "alt_text_kr": "낡은 나무 마루에 놓인 노란 잎 하나",
+      "photo_global_id": "KPE-V28-P019"
+    },
+    {
+      "card": 5,
+      "slot": "S6",
+      "image": "KPE_Vol28_Postcard_5.jpg",
+      "alt_text_en": "A faint construction site against a sunset sky over the hills",
+      "alt_text_kr": "산 위 노을 하늘을 배경으로 희미한 건설 현장",
+      "photo_global_id": "KPE-V28-P004"
+    }
+  ],
+  "postcard_link": ""
 }

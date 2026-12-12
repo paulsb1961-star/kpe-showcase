@@ -245,5 +245,48 @@
       "episode_en": "Episode 04 — Gangneung",
       "episode_kr": "이야기 04 — 강릉"
     }
-  ]
+  ],
+  "postcards": [
+    {
+      "card": 1,
+      "slot": "S1",
+      "image": "KPE_Vol21_Postcard_1.jpg",
+      "alt_text_en": "A red wooden pillar with an iron ring on its stone base",
+      "alt_text_kr": "주출돌 위의, 쇠고리가 달린 붉은 나무 기둥",
+      "photo_global_id": "KPE-V21-P015"
+    },
+    {
+      "card": 2,
+      "slot": "S2",
+      "image": "KPE_Vol21_Postcard_2.jpg",
+      "alt_text_en": "Children playing on a lawn, softly blurred",
+      "alt_text_kr": "부드럽게 흐려진, 잔디밭에서 노는 아이들",
+      "photo_global_id": "KPE-V21-P009"
+    },
+    {
+      "card": 3,
+      "slot": "S3",
+      "image": "KPE_Vol21_Postcard_3.jpg",
+      "alt_text_en": "The red shrine at the end of a stone path, with visitors",
+      "alt_text_kr": "돌길 끝의 붉은 정자각과 관람객들",
+      "photo_global_id": "KPE-V21-P014"
+    },
+    {
+      "card": 4,
+      "slot": "S4",
+      "image": "KPE_Vol21_Postcard_4.jpg",
+      "alt_text_en": "A pine trunk in close-up in the forest",
+      "alt_text_kr": "숲속 소나무 줄기의 근접",
+      "photo_global_id": "KPE-V21-P024"
+    },
+    {
+      "card": 5,
+      "slot": "S6",
+      "image": "KPE_Vol21_Postcard_5.jpg",
+      "alt_text_en": "Two people seen from behind, seated on a bench beneath autumn trees",
+      "alt_text_kr": "단풍 나무 아래  벤치에 앉은 두 사람 뒷 모습",
+      "photo_global_id": "KPE-V21-P031"
+    }
+  ],
+  "postcard_link": ""
 }

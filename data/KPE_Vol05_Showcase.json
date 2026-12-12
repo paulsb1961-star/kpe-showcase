@@ -270,5 +270,48 @@
       "episode_en": "Episode 04 — Traces",
       "episode_kr": "이야기 04 — 흔적"
     }
-  ]
+  ],
+  "postcards": [
+    {
+      "card": 1,
+      "slot": "S1",
+      "image": "KPE_Vol05_Postcard_1.jpg",
+      "alt_text_en": "Close-up of snow resting on a wooden railing",
+      "alt_text_kr": "나무 난간에 앉은 눈의 근접",
+      "photo_global_id": "KPE-V05-P016"
+    },
+    {
+      "card": 2,
+      "slot": "S2",
+      "image": "KPE_Vol05_Postcard_2.jpg",
+      "alt_text_en": "Snow-laden branches over a pavilion railing, mountains beyond",
+      "alt_text_kr": "정자 난간 위로 눈 얹힌 가지들, 그 너머의 산",
+      "photo_global_id": "KPE-V05-P015"
+    },
+    {
+      "card": 3,
+      "slot": "S3",
+      "image": "KPE_Vol05_Postcard_3.jpg",
+      "alt_text_en": "Snow-covered village rooftops beneath misty mountains",
+      "alt_text_kr": "안개 낀 산 아래 눈 덮인 마을 지붕들",
+      "photo_global_id": "KPE-V05-P026"
+    },
+    {
+      "card": 4,
+      "slot": "S4",
+      "image": "KPE_Vol05_Postcard_4.jpg",
+      "alt_text_en": "Dried winter seed pods dusted with snow",
+      "alt_text_kr": "눈이 살짝 올라앉은 마른 씨앗 꼬투리",
+      "photo_global_id": "KPE-V05-P023"
+    },
+    {
+      "card": 5,
+      "slot": "S6",
+      "image": "KPE_Vol05_Postcard_5.jpg",
+      "alt_text_en": "A bench on a snowfield and footprints beneath bare trees",
+      "alt_text_kr": "눈밭의 벤치와 앙상한 나무 아래 발자국",
+      "photo_global_id": "KPE-V05-P008"
+    }
+  ],
+  "postcard_link": ""
 }

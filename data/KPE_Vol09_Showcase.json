@@ -250,5 +250,48 @@
       "episode_en": "Episode 04 — The Village",
       "episode_kr": "이야기 04 — 마을"
     }
-  ]
+  ],
+  "postcards": [
+    {
+      "card": 1,
+      "slot": "S1",
+      "image": "KPE_Vol09_Postcard_1.jpg",
+      "alt_text_en": "An elderly man at a railing, gazing at the mountain",
+      "alt_text_kr": "난간에 기대 산을 바라보는 노인의 뒷모습",
+      "photo_global_id": "KPE-V09-P023"
+    },
+    {
+      "card": 2,
+      "slot": "S2",
+      "image": "KPE_Vol09_Postcard_2.jpg",
+      "alt_text_en": "A weathered dead branch in close-up",
+      "alt_text_kr": "풍화된 죽은 가지의 근접",
+      "photo_global_id": "KPE-V09-P014"
+    },
+    {
+      "card": 3,
+      "slot": "S3",
+      "image": "KPE_Vol09_Postcard_3.jpg",
+      "alt_text_en": "A stone civil-official statue standing at a grave between tree trunks",
+      "alt_text_kr": "나무 줄기 사이 묘지에 서 있는 문인석",
+      "photo_global_id": "KPE-V09-P009"
+    },
+    {
+      "card": 4,
+      "slot": "S4",
+      "image": "KPE_Vol09_Postcard_4.jpg",
+      "alt_text_en": "The stele of a mountain-spirit altar with a metal incense burner",
+      "alt_text_kr": "금속 향로가 놓인 산신제단의 비석",
+      "photo_global_id": "KPE-V09-P011"
+    },
+    {
+      "card": 5,
+      "slot": "S6",
+      "image": "KPE_Vol09_Postcard_5.jpg",
+      "alt_text_en": "Sunlight breaking through dark clouds above the horizon",
+      "alt_text_kr": "지평선 위 먹구름을 뚫고 새어드는 햇빛",
+      "photo_global_id": "KPE-V09-P016"
+    }
+  ],
+  "postcard_link": ""
 }

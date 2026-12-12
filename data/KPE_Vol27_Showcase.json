@@ -250,5 +250,48 @@
       "episode_en": "Episode 04 — Returning Home",
       "episode_kr": "이야기 04 — 귀가"
     }
-  ]
+  ],
+  "postcards": [
+    {
+      "card": 1,
+      "slot": "S1",
+      "image": "KPE_Vol27_Postcard_1.jpg",
+      "alt_text_en": "Autumn colours beyond the dark painted brackets of the gate roof",
+      "alt_text_kr": "성문 지붕의 어두운 단청 너머 가을빛",
+      "photo_global_id": "KPE-V27-P019"
+    },
+    {
+      "card": 2,
+      "slot": "S2",
+      "image": "KPE_Vol27_Postcard_2.jpg",
+      "alt_text_en": "Bare vines and autumn leaves lit by the sun",
+      "alt_text_kr": "햇빛을 받은 앙상한 덩굴과 단풍잎",
+      "photo_global_id": "KPE-V27-P011"
+    },
+    {
+      "card": 3,
+      "slot": "S3",
+      "image": "KPE_Vol27_Postcard_3.jpg",
+      "alt_text_en": "Fallen leaves scattered over mossy rocks and a fence",
+      "alt_text_kr": "이끼 낀 바위와 울타리에 흩어진 낙엽",
+      "photo_global_id": "KPE-V27-P014"
+    },
+    {
+      "card": 4,
+      "slot": "S4",
+      "image": "KPE_Vol27_Postcard_4.jpg",
+      "alt_text_en": "A hiker with poles on a paved trail among autumn trees",
+      "alt_text_kr": "단풍 나무 사이 포장길을 스틱 짚고 걷는 등산객",
+      "photo_global_id": "KPE-V27-P010"
+    },
+    {
+      "card": 5,
+      "slot": "S6",
+      "image": "KPE_Vol27_Postcard_5.jpg",
+      "alt_text_en": "A large tree trunk and fallen leaves on a mossy slope in autumn",
+      "alt_text_kr": "가을, 이끼 낀 비탈의 굵은 나무 줄기와 낙엽",
+      "photo_global_id": "KPE-V27-P009"
+    }
+  ],
+  "postcard_link": ""
 }

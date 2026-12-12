@@ -265,5 +265,48 @@
       "episode_en": "Episode 04 — Lives",
       "episode_kr": "이야기 04 — 생명"
     }
-  ]
+  ],
+  "postcards": [
+    {
+      "card": 1,
+      "slot": "S1",
+      "image": "KPE_Vol08_Postcard_1.jpg",
+      "alt_text_en": "A mossy log glowing green in backlight",
+      "alt_text_kr": "역광에 초록빛으로 빛나는 이끼 낀 통나무",
+      "photo_global_id": "KPE-V08-P024"
+    },
+    {
+      "card": 2,
+      "slot": "S2",
+      "image": "KPE_Vol08_Postcard_2.jpg",
+      "alt_text_en": "Sunlight shining through oak branches",
+      "alt_text_kr": "참나무 가지 사이로 비치는 햇살",
+      "photo_global_id": "KPE-V08-P018"
+    },
+    {
+      "card": 3,
+      "slot": "S3",
+      "image": "KPE_Vol08_Postcard_3.jpg",
+      "alt_text_en": "A mound of earth strewn with pine needles",
+      "alt_text_kr": "솔잎이 덮인 흙더미",
+      "photo_global_id": "KPE-V08-P007"
+    },
+    {
+      "card": 4,
+      "slot": "S4",
+      "image": "KPE_Vol08_Postcard_4.jpg",
+      "alt_text_en": "Pine cones lying among fallen needles on the forest floor",
+      "alt_text_kr": "솔잎 떨어진 숲 바닥에 놓인 솔방울들",
+      "photo_global_id": "KPE-V08-P008"
+    },
+    {
+      "card": 5,
+      "slot": "S6",
+      "image": "KPE_Vol08_Postcard_5.jpg",
+      "alt_text_en": "A leaning gravestone on a wooded slope, a distant figure",
+      "alt_text_kr": "숲 비탈의 기울어진 묘비석, 저편의 한 사람",
+      "photo_global_id": "KPE-V08-P010"
+    }
+  ],
+  "postcard_link": ""
 }

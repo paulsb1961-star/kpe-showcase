@@ -265,5 +265,48 @@
       "episode_en": "Episode 04 — Time",
       "episode_kr": "이야기 04 — 시간"
     }
-  ]
+  ],
+  "postcards": [
+    {
+      "card": 1,
+      "slot": "S1",
+      "image": "KPE_Vol10_Postcard_1.jpg",
+      "alt_text_en": "A disused railway track receding among fallen leaves",
+      "alt_text_kr": "낙엽 사이로 멀어지는 폐선로",
+      "photo_global_id": "KPE-V10-P004"
+    },
+    {
+      "card": 2,
+      "slot": "S2",
+      "image": "KPE_Vol10_Postcard_2.jpg",
+      "alt_text_en": "A person in a dark coat walking a paved path with tactile paving at dusk",
+      "alt_text_kr": "저물녘, 점자블록 깔린 포장 길을 걷는 어두운 외투의 사람",
+      "photo_global_id": "KPE-V10-P011"
+    },
+    {
+      "card": 3,
+      "slot": "S3",
+      "image": "KPE_Vol10_Postcard_3.jpg",
+      "alt_text_en": "A person seated on a stone bench by the water, lights reflected on the stream",
+      "alt_text_kr": "물가 돌 의자에 앉은 사람의 뒷모습, 수면에 번진 불빛",
+      "photo_global_id": "KPE-V10-P007"
+    },
+    {
+      "card": 4,
+      "slot": "S4",
+      "image": "KPE_Vol10_Postcard_4.jpg",
+      "alt_text_en": "A mother and child crossing stepping stones over the stream",
+      "alt_text_kr": "개천의 징검다리를 건너는 엄마와 아이",
+      "photo_global_id": "KPE-V10-P014"
+    },
+    {
+      "card": 5,
+      "slot": "S6",
+      "image": "KPE_Vol10_Postcard_5.jpg",
+      "alt_text_en": "A figure at a bus stop on a night street beneath a red traffic light",
+      "alt_text_kr": "붉은 신호등 아래 밤거리 버스 정류장 모습",
+      "photo_global_id": "KPE-V10-P023"
+    }
+  ],
+  "postcard_link": ""
 }
