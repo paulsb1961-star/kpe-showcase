@@ -1,158 +1,457 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://paulsb1961-star.github.io/kpe-showcase/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://paulsb1961-star.github.io/kpe-showcase/vol-01/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol01_overture_img.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol01_ep01_01_buyongji2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol01_ep02_01_seungjaejeong.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol01_ep03_03_visitors3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol01_ep04_01_children.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol01_Postcard_1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol01_Postcard_2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol01_Postcard_3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol01_Postcard_4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol01_Postcard_5.jpg</image:loc></image:image>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://paulsb1961-star.github.io/kpe-showcase/vol-02/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol02_overture_img1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol02_ep01_01_showerbuyongjeong.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol02_ep02_01_soakedpond.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol02_ep03_01_flowingsteps.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol02_ep04_01_manumbrella.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol02_Postcard_1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol02_Postcard_2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol02_Postcard_3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol02_Postcard_4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol02_Postcard_5.jpg</image:loc></image:image>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://paulsb1961-star.github.io/kpe-showcase/vol-03/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol03_overture_img1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol03_ep01_01_visitors.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol03_ep02_02_childwoman.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol03_ep03_01_returning.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol03_ep04_01_recomposition.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol03_Postcard_1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol03_Postcard_2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol03_Postcard_3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol03_Postcard_4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol03_Postcard_5.jpg</image:loc></image:image>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://paulsb1961-star.github.io/kpe-showcase/vol-04/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol04_overture_img1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol04_ep01_01_FirstSnow.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol04_ep02_01_TheVillage.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol04_ep03_01_Snowflakes.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol04_ep04_01_SnowFlowers.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol04_Postcard_1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol04_Postcard_2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol04_Postcard_3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol04_Postcard_4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol04_Postcard_5.jpg</image:loc></image:image>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://paulsb1961-star.github.io/kpe-showcase/vol-05/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol05_overture_img.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol05_ep01_01_Snowfield.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol05_ep02_01_Pavilion.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol05_ep03_01_TheHill.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol05_ep04_01_TheTraces.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol05_Postcard_1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol05_Postcard_2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol05_Postcard_3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol05_Postcard_4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol05_Postcard_5.jpg</image:loc></image:image>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://paulsb1961-star.github.io/kpe-showcase/vol-06/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol06_overture_img.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol06_ep01_01_Hill.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol06_ep02_01_SnowPath.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol06_ep03_01_Traces.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol06_ep04_01_Silence.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol06_Postcard_1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol06_Postcard_2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol06_Postcard_3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol06_Postcard_4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol06_Postcard_5.jpg</image:loc></image:image>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://paulsb1961-star.github.io/kpe-showcase/vol-07/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol07_overture_img1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol07_ep01_01_came.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol07_ep02_02_went2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol07_ep03_01_village.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol07_ep04_02_People2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol07_Postcard_1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol07_Postcard_2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol07_Postcard_3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol07_Postcard_4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol07_Postcard_5.jpg</image:loc></image:image>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://paulsb1961-star.github.io/kpe-showcase/vol-08/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol08_overture_img1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol08_ep01_01_lifedeath.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol08_ep02_02_Traces2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol08_ep03_01_Sunlight.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol08_ep04_01_Lives.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol08_Postcard_1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol08_Postcard_2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol08_Postcard_3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol08_Postcard_4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol08_Postcard_5.jpg</image:loc></image:image>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://paulsb1961-star.github.io/kpe-showcase/vol-09/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol09_overture_img1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol09_ep01_01_past.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol09_ep02_01_present.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol09_ep03_01_graves.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol09_ep04_01_village.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol09_Postcard_1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol09_Postcard_2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol09_Postcard_3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol09_Postcard_4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol09_Postcard_5.jpg</image:loc></image:image>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://paulsb1961-star.github.io/kpe-showcase/vol-10/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol10_overture_img1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol10_ep01_01_Memory.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol10_ep02_01_Heart.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol10_ep03_01_Window.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol10_ep04_02_Time2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol10_Postcard_1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol10_Postcard_2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol10_Postcard_3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol10_Postcard_4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol10_Postcard_5.jpg</image:loc></image:image>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://paulsb1961-star.github.io/kpe-showcase/vol-11/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol11_overture_img1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol11_ep01_01_Darkness.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol11_ep02_01_Signboards.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol11_ep03_01_primitivemen.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol11_ep04_01_Survival.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol11_Postcard_1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol11_Postcard_2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol11_Postcard_3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol11_Postcard_4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol11_Postcard_5.jpg</image:loc></image:image>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://paulsb1961-star.github.io/kpe-showcase/vol-12/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol12_overture_img1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol12_ep01_01_Gap.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol12_ep02_01_fruits.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol12_ep03_01_Library.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol12_ep04_01_Train.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol12_Postcard_1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol12_Postcard_2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol12_Postcard_3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol12_Postcard_4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol12_Postcard_5.jpg</image:loc></image:image>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://paulsb1961-star.github.io/kpe-showcase/vol-13/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol13_overture_img1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol13_ep01_01_newbuds.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol13_ep02_01_templewindow1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol13_ep03_01_visitors2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol13_ep04_02_rubbershoes1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol13_Postcard_1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol13_Postcard_2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol13_Postcard_3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol13_Postcard_4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol13_Postcard_5.jpg</image:loc></image:image>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://paulsb1961-star.github.io/kpe-showcase/vol-14/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol14_overture_img1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol14_ep01_01_stonebuddha.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol14_ep02_01_Courtyard.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol14_ep03_01_templedoor.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol14_ep04_01_mudwall.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol14_Postcard_1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol14_Postcard_2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol14_Postcard_3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol14_Postcard_4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol14_Postcard_5.jpg</image:loc></image:image>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://paulsb1961-star.github.io/kpe-showcase/vol-15/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol15_overture_img1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol15_ep01_01_mountainpath.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol15_ep02_01_windchime.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol15_ep03_01_rockcarvedbuddha.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol15_ep04_01_Sanryeongak.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol15_Postcard_1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol15_Postcard_2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol15_Postcard_3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol15_Postcard_4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol15_Postcard_5.jpg</image:loc></image:image>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://paulsb1961-star.github.io/kpe-showcase/vol-16/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol16_overture_img1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol16_ep01_01_Sunlight.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol16_ep02_01_FlowerPetals3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol16_ep03_01_BeyondChanggyeonggung.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol16_ep04_01_InnerCourtyard.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol16_Postcard_1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol16_Postcard_2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol16_Postcard_3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol16_Postcard_4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol16_Postcard_5.jpg</image:loc></image:image>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://paulsb1961-star.github.io/kpe-showcase/vol-17/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol17_ep01_04_springpond.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol17_ep01_02_springblossoms2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol17_ep02_01_springvisitor.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol17_ep03_01_autumnshade.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol17_ep04_02_springvisitors2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol17_Postcard_1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol17_Postcard_2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol17_Postcard_3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol17_Postcard_4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol17_Postcard_5.jpg</image:loc></image:image>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://paulsb1961-star.github.io/kpe-showcase/vol-18/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol18_overture_img1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol18_ep01_01_Leaves.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol18_ep02_01_Youth.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol18_ep03_01_ChildandNun.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol18_ep04_01_Ripples.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol18_Postcard_1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol18_Postcard_2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol18_Postcard_3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol18_Postcard_4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol18_Postcard_5.jpg</image:loc></image:image>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://paulsb1961-star.github.io/kpe-showcase/vol-19/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol19_overture_img.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol19_ep01_01_roof.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol19_ep02_01_sunlight.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol19_ep03_01_shadow.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol19_ep04_01_observationdeck.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol19_Postcard_1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol19_Postcard_2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol19_Postcard_3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol19_Postcard_4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol19_Postcard_5.jpg</image:loc></image:image>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://paulsb1961-star.github.io/kpe-showcase/vol-20/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol20_overture_img.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol20_ep01_01_afternoon.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol20_ep02_01_chairs.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol20_ep03_02_photoexhibitionroom.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol20_ep04_01_wallshadow.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol20_Postcard_1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol20_Postcard_2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol20_Postcard_3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol20_Postcard_4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol20_Postcard_5.jpg</image:loc></image:image>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://paulsb1961-star.github.io/kpe-showcase/vol-21/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol21_overture_img.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol21_ep01_01_taeneungtomb.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol21_ep02_01_taeneungvisitors.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol21_ep03_01_foresttrail2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol21_ep04_01_visitors4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol21_Postcard_1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol21_Postcard_2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol21_Postcard_3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol21_Postcard_4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol21_Postcard_5.jpg</image:loc></image:image>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://paulsb1961-star.github.io/kpe-showcase/vol-22/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol22_overture_img1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol22_ep01_01_woman.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol22_ep02_03_visitor2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol22_ep03_02_apartments.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol22_ep04_01_hongsalmunclouds.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol22_Postcard_1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol22_Postcard_2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol22_Postcard_3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol22_Postcard_4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol22_Postcard_5.jpg</image:loc></image:image>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://paulsb1961-star.github.io/kpe-showcase/vol-23/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol23_overture_img1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol23_ep01_01_bukchoncentergate.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol23_ep02_01_womanredumbrella.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol23_ep03_02_raindropsbamboo.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol23_Postcard_1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol23_Postcard_2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol23_Postcard_3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol23_Postcard_4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol23_Postcard_5.jpg</image:loc></image:image>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://paulsb1961-star.github.io/kpe-showcase/vol-24/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol24_overture_img1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol24_ep01_01_children.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol24_ep02_01_children5.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol24_ep03_01_children9.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol24_ep04_01_children14.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol24_Postcard_1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol24_Postcard_2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol24_Postcard_3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol24_Postcard_4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol24_Postcard_5.jpg</image:loc></image:image>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://paulsb1961-star.github.io/kpe-showcase/vol-25/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol25_overture_img1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol25_ep01_01_momandchild.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol25_ep02_02_uphillpath.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol25_ep03_01_namsanautumnfoliage.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol25_ep04_01_namsantower.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol25_Postcard_1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol25_Postcard_2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol25_Postcard_3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol25_Postcard_4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol25_Postcard_5.jpg</image:loc></image:image>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://paulsb1961-star.github.io/kpe-showcase/vol-26/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol26_overture_img1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol26_ep01_01_children.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol26_ep02_01_silvergrass.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol26_ep03_01_couplewithparasol.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol26_ep04_01_takingphotos2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol26_Postcard_1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol26_Postcard_2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol26_Postcard_3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol26_Postcard_4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol26_Postcard_5.jpg</image:loc></image:image>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://paulsb1961-star.github.io/kpe-showcase/vol-27/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol27_overture_img1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol27_ep01_01_bukhansanautumnfoliage.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol27_ep02_01_vinesundersunlight.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol27_ep03_01_autumnleavesbeyondeaves2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol27_ep04_01_hiker.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol27_Postcard_1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol27_Postcard_2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol27_Postcard_3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol27_Postcard_4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol27_Postcard_5.jpg</image:loc></image:image>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://paulsb1961-star.github.io/kpe-showcase/vol-28/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol28_overture_img1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol28_ep01_01_shadow.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol28_ep02_01_walk.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol28_ep03_01_rock.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol28_ep04_01_returninghome.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol28_Postcard_1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol28_Postcard_2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol28_Postcard_3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol28_Postcard_4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol28_Postcard_5.jpg</image:loc></image:image>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://paulsb1961-star.github.io/kpe-showcase/vol-29/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol29_overture_img1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol29_ep01_01_bukhansan.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol29_ep02_01_waterstream.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol29_ep03_01_seoulsky.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol29_ep04_01_ascendingpath.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol29_Postcard_1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol29_Postcard_2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol29_Postcard_3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol29_Postcard_4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol29_Postcard_5.jpg</image:loc></image:image>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://paulsb1961-star.github.io/kpe-showcase/vol-30/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol30_overture_img1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol30_ep01_01_autumnfoliage.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol30_ep02_01_autumnwaves2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol30_ep03_02_womaninautumn4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/vol30_ep04_02_guests21.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol30_Postcard_1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol30_Postcard_2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol30_Postcard_3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol30_Postcard_4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://paulsb1961-star.github.io/kpe-showcase/images/KPE_Vol30_Postcard_5.jpg</image:loc></image:image>
     <priority>0.8</priority>
   </url>
 </urlset>
