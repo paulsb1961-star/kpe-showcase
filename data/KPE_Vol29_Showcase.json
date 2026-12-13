@@ -24,7 +24,7 @@
       "emotion_tags": "E07 사색",
       "route_order": 1,
       "place": "Geumseonsa Temple / 금선사",
-      "year": "2024",
+      "year": "2025",
       "lat": 37.6205778,
       "lng": 126.9533792,
       "audio": {
@@ -236,9 +236,9 @@
       "card": 1,
       "slot": "S1",
       "image": "KPE_Vol29_Postcard_1.jpg",
-      "alt_text_en": "An old rusted padlock on a metal gate",
-      "alt_text_kr": "철문에 걸린 녹슨 낡은 자물쇠",
-      "photo_global_id": "KPE-V29-P025"
+      "alt_text_en": "A visitor passing the Geumseonsa valley and stepping onto the mountain path",
+      "alt_text_kr": "금선사 계곡을 지나 산길로 접어드는 방문객",
+      "photo_global_id": "KPE-V29-P032"
     },
     {
       "card": 2,
