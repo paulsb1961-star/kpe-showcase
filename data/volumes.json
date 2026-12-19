@@ -6,7 +6,11 @@
     "place_en": "Changdeokgung Palace",
     "place_kr": "창덕궁",
     "cover": "KPE_Vol01_Postcard_1.jpg",
-    "data": "KPE_Vol01_Showcase.json"
+    "data": "KPE_Vol01_Showcase.json",
+    "buy_link": "https://www.amazon.com/dp/B0H6LZP6YC",
+    "audiobook_link": "",
+    "frame_link": "https://www.etsy.com/listing/4642509976",
+    "postcard_link": "https://www.etsy.com/listing/4642530008"
   },
   {
     "vol": "02",
@@ -15,7 +19,11 @@
     "place_en": "Changdeokgung Palace II",
     "place_kr": "창덕궁 II",
     "cover": "KPE_Vol02_Postcard_1.jpg",
-    "data": "KPE_Vol02_Showcase.json"
+    "data": "KPE_Vol02_Showcase.json",
+    "buy_link": "https://www.amazon.com/dp/B0H6LWGGTQ",
+    "audiobook_link": "",
+    "frame_link": "https://www.etsy.com/listing/4643095280",
+    "postcard_link": "https://www.etsy.com/listing/4643157637"
   },
   {
     "vol": "03",
@@ -24,7 +32,11 @@
     "place_en": "Gyeongbokgung Palace",
     "place_kr": "경복궁",
     "cover": "KPE_Vol03_Postcard_1.jpg",
-    "data": "KPE_Vol03_Showcase.json"
+    "data": "KPE_Vol03_Showcase.json",
+    "buy_link": "https://www.amazon.com/dp/B0H6LY5B4Y",
+    "audiobook_link": "",
+    "frame_link": "https://www.etsy.com/listing/4643108025",
+    "postcard_link": "https://www.etsy.com/listing/4643147562"
   },
   {
     "vol": "04",
@@ -33,7 +45,11 @@
     "place_en": "Eunpyeong Hanok Village",
     "place_kr": "한옥마을",
     "cover": "KPE_Vol04_Postcard_1.jpg",
-    "data": "KPE_Vol04_Showcase.json"
+    "data": "KPE_Vol04_Showcase.json",
+    "buy_link": "https://www.amazon.com/dp/B0HFBL3456",
+    "audiobook_link": "",
+    "frame_link": "https://www.etsy.com/listing/4643102000",
+    "postcard_link": "https://www.etsy.com/listing/4643148098"
   },
   {
     "vol": "05",
@@ -42,7 +58,11 @@
     "place_en": "Yongchuljeong Pavilion",
     "place_kr": "용출정",
     "cover": "KPE_Vol05_Postcard_1.jpg",
-    "data": "KPE_Vol05_Showcase.json"
+    "data": "KPE_Vol05_Showcase.json",
+    "buy_link": "https://www.amazon.com/dp/B0HFBRXFTG",
+    "audiobook_link": "",
+    "frame_link": "https://www.etsy.com/listing/4643103140",
+    "postcard_link": "https://www.etsy.com/listing/4643148652"
   },
   {
     "vol": "06",
@@ -51,7 +71,11 @@
     "place_en": "Gijachon Village",
     "place_kr": "기자촌",
     "cover": "KPE_Vol06_Postcard_1.jpg",
-    "data": "KPE_Vol06_Showcase.json"
+    "data": "KPE_Vol06_Showcase.json",
+    "buy_link": "https://www.amazon.com/dp/B0HFBLP5RT",
+    "audiobook_link": "",
+    "frame_link": "https://www.etsy.com/listing/4643105566",
+    "postcard_link": "https://www.etsy.com/listing/4643160283"
   },
   {
     "vol": "07",
@@ -60,7 +84,11 @@
     "place_en": "Gijachon II & Umulgol",
     "place_kr": "기자촌 II · 우물골",
     "cover": "KPE_Vol07_Postcard_1.jpg",
-    "data": "KPE_Vol07_Showcase.json"
+    "data": "KPE_Vol07_Showcase.json",
+    "buy_link": "https://www.amazon.com/dp/B0HFVKG431",
+    "audiobook_link": "",
+    "frame_link": "https://www.etsy.com/listing/4643118839",
+    "postcard_link": "https://www.etsy.com/listing/4643149838"
   },
   {
     "vol": "08",
@@ -69,7 +97,11 @@
     "place_en": "Sangnim · Pokpodong",
     "place_kr": "상림마을 · 폭포동",
     "cover": "KPE_Vol08_Postcard_1.jpg",
-    "data": "KPE_Vol08_Showcase.json"
+    "data": "KPE_Vol08_Showcase.json",
+    "buy_link": "https://www.amazon.com/dp/B0GZJP14T5",
+    "audiobook_link": "",
+    "frame_link": "https://www.etsy.com/listing/4643120393",
+    "postcard_link": "https://www.etsy.com/listing/4643150392"
   },
   {
     "vol": "09",
@@ -78,7 +110,11 @@
     "place_en": "Hanok Village II & Jegakmal",
     "place_kr": "한옥마을 II · 제각말",
     "cover": "KPE_Vol09_Postcard_1.jpg",
-    "data": "KPE_Vol09_Showcase.json"
+    "data": "KPE_Vol09_Showcase.json",
+    "buy_link": "https://www.amazon.com/dp/B0GXGSQ3QY",
+    "audiobook_link": "",
+    "frame_link": "https://www.etsy.com/listing/4643110448",
+    "postcard_link": "https://www.etsy.com/listing/4643161941"
   },
   {
     "vol": "10",
@@ -87,7 +123,11 @@
     "place_en": "Seoul Seunghwawon · Gongneung Stream · Dongsan-dong",
     "place_kr": "승화원 · 공릉천 · 동산동",
     "cover": "KPE_Vol10_Postcard_1.jpg",
-    "data": "KPE_Vol10_Showcase.json"
+    "data": "KPE_Vol10_Showcase.json",
+    "buy_link": "https://www.amazon.com/dp/B0HFZLMY3G",
+    "audiobook_link": "",
+    "frame_link": "https://www.etsy.com/listing/4643122869",
+    "postcard_link": "https://www.etsy.com/listing/4643162551"
   },
   {
     "vol": "11",
@@ -96,7 +136,11 @@
     "place_en": "Changneung Stream · Bulgwang",
     "place_kr": "골목길 · 창릉천",
     "cover": "KPE_Vol11_Postcard_1.jpg",
-    "data": "KPE_Vol11_Showcase.json"
+    "data": "KPE_Vol11_Showcase.json",
+    "buy_link": "https://www.amazon.com/dp/B0HFZNGLLH",
+    "audiobook_link": "",
+    "frame_link": "https://www.etsy.com/listing/4643123823",
+    "postcard_link": "https://www.etsy.com/listing/4643151942"
   },
   {
     "vol": "12",
@@ -105,7 +149,11 @@
     "place_en": "Bulgwangsa · Bulgwang Park",
     "place_kr": "절길 · 공원길",
     "cover": "KPE_Vol12_Postcard_1.jpg",
-    "data": "KPE_Vol12_Showcase.json"
+    "data": "KPE_Vol12_Showcase.json",
+    "buy_link": "https://www.amazon.com/dp/B0HFZXGHJX",
+    "audiobook_link": "",
+    "frame_link": "https://www.etsy.com/listing/4643125289",
+    "postcard_link": "https://www.etsy.com/listing/4643163575"
   },
   {
     "vol": "13",
@@ -114,7 +162,11 @@
     "place_en": "Jingwansa Temple",
     "place_kr": "진관사",
     "cover": "KPE_Vol13_Postcard_1.jpg",
-    "data": "KPE_Vol13_Showcase.json"
+    "data": "KPE_Vol13_Showcase.json",
+    "buy_link": "https://www.amazon.com/dp/B0HG23MRYR",
+    "audiobook_link": "",
+    "frame_link": "https://www.etsy.com/listing/4643126157",
+    "postcard_link": "https://www.etsy.com/listing/4643153466"
   },
   {
     "vol": "14",
@@ -123,7 +175,11 @@
     "place_en": "Samhwasa Temple",
     "place_kr": "삼화사",
     "cover": "KPE_Vol14_Postcard_1.jpg",
-    "data": "KPE_Vol14_Showcase.json"
+    "data": "KPE_Vol14_Showcase.json",
+    "buy_link": "https://www.amazon.com/dp/B0HG1XNMZR",
+    "audiobook_link": "",
+    "frame_link": "https://www.etsy.com/listing/4643127019",
+    "postcard_link": "https://www.etsy.com/listing/4643153992"
   },
   {
     "vol": "15",
@@ -132,7 +188,11 @@
     "place_en": "Samcheonsa Temple",
     "place_kr": "삼천사",
     "cover": "KPE_Vol15_Postcard_1.jpg",
-    "data": "KPE_Vol15_Showcase.json"
+    "data": "KPE_Vol15_Showcase.json",
+    "buy_link": "https://www.amazon.com/dp/B0HG265JZS",
+    "audiobook_link": "",
+    "frame_link": "https://www.etsy.com/listing/4643127877",
+    "postcard_link": "https://www.etsy.com/listing/4643165519"
   },
   {
     "vol": "16",
@@ -141,7 +201,11 @@
     "place_en": "Changgyeonggung Palace",
     "place_kr": "창경궁",
     "cover": "KPE_Vol16_Postcard_1.jpg",
-    "data": "KPE_Vol16_Showcase.json"
+    "data": "KPE_Vol16_Showcase.json",
+    "buy_link": "https://www.amazon.com/dp/B0HG4KZK2H",
+    "audiobook_link": "",
+    "frame_link": "https://www.etsy.com/listing/4643117904",
+    "postcard_link": "https://www.etsy.com/listing/4643166031"
   },
   {
     "vol": "17",
@@ -150,7 +214,11 @@
     "place_en": "Deoksugung Palace",
     "place_kr": "덕수궁",
     "cover": "KPE_Vol17_Postcard_1.jpg",
-    "data": "KPE_Vol17_Showcase.json"
+    "data": "KPE_Vol17_Showcase.json",
+    "buy_link": "https://www.amazon.com/dp/B0HG4DSL2H",
+    "audiobook_link": "",
+    "frame_link": "https://www.etsy.com/listing/4643118638",
+    "postcard_link": "https://www.etsy.com/listing/4643155688"
   },
   {
     "vol": "18",
@@ -159,7 +227,11 @@
     "place_en": "Seonyudo Park",
     "place_kr": "선유도",
     "cover": "KPE_Vol18_Postcard_1.jpg",
-    "data": "KPE_Vol18_Showcase.json"
+    "data": "KPE_Vol18_Showcase.json",
+    "buy_link": "https://www.amazon.com/dp/B0HG4LQLP3",
+    "audiobook_link": "",
+    "frame_link": "https://www.etsy.com/listing/4643130423",
+    "postcard_link": "https://www.etsy.com/listing/4643156310"
   },
   {
     "vol": "19",
@@ -168,7 +240,11 @@
     "place_en": "Eunpyeong Hanok Village",
     "place_kr": "한옥박물관",
     "cover": "KPE_Vol19_Postcard_1.jpg",
-    "data": "KPE_Vol19_Showcase.json"
+    "data": "KPE_Vol19_Showcase.json",
+    "buy_link": "https://www.amazon.com/dp/B0HG4GCKSK",
+    "audiobook_link": "",
+    "frame_link": "https://www.etsy.com/listing/4643120558",
+    "postcard_link": "https://www.etsy.com/listing/4643167911"
   },
   {
     "vol": "20",
@@ -177,7 +253,11 @@
     "place_en": "National Museum of Modern and Contemporary Art",
     "place_kr": "현대미술관",
     "cover": "KPE_Vol20_Postcard_1.jpg",
-    "data": "KPE_Vol20_Showcase.json"
+    "data": "KPE_Vol20_Showcase.json",
+    "buy_link": "https://www.amazon.com/dp/B0HG4LC3BR",
+    "audiobook_link": "",
+    "frame_link": "https://www.etsy.com/listing/4643132117",
+    "postcard_link": "https://www.etsy.com/listing/4643157490"
   },
   {
     "vol": "21",
@@ -186,7 +266,11 @@
     "place_en": "Taegangneung Royal Tomb",
     "place_kr": "태강릉",
     "cover": "KPE_Vol21_Postcard_1.jpg",
-    "data": "KPE_Vol21_Showcase.json"
+    "data": "KPE_Vol21_Showcase.json",
+    "buy_link": "https://www.amazon.com/dp/B0HG4GVL75",
+    "audiobook_link": "",
+    "frame_link": "https://www.etsy.com/listing/4643133307",
+    "postcard_link": "https://www.etsy.com/listing/4643158000"
   },
   {
     "vol": "22",
@@ -195,7 +279,11 @@
     "place_en": "Uireung Royal Tomb",
     "place_kr": "의릉",
     "cover": "KPE_Vol22_Postcard_1.jpg",
-    "data": "KPE_Vol22_Showcase.json"
+    "data": "KPE_Vol22_Showcase.json",
+    "buy_link": "https://www.amazon.com/dp/B0HG4LLM33",
+    "audiobook_link": "",
+    "frame_link": "https://www.etsy.com/listing/4643123238",
+    "postcard_link": "https://www.etsy.com/listing/4643158504"
   },
   {
     "vol": "23",
@@ -204,7 +292,11 @@
     "place_en": "Bukchon Cultural Center",
     "place_kr": "가을비 · 계동, 북촌문화센터",
     "cover": "KPE_Vol23_Postcard_1.jpg",
-    "data": "KPE_Vol23_Showcase.json"
+    "data": "KPE_Vol23_Showcase.json",
+    "buy_link": "https://www.amazon.com/dp/B0HG4NDD55",
+    "audiobook_link": "",
+    "frame_link": "https://www.etsy.com/listing/4643123958",
+    "postcard_link": "https://www.etsy.com/listing/4643170075"
   },
   {
     "vol": "24",
@@ -213,7 +305,11 @@
     "place_en": "Yongsan",
     "place_kr": "아이들 · 용산",
     "cover": "KPE_Vol24_Postcard_1.jpg",
-    "data": "KPE_Vol24_Showcase.json"
+    "data": "KPE_Vol24_Showcase.json",
+    "buy_link": "https://www.amazon.com/dp/B0HG4PQ7DH",
+    "audiobook_link": "",
+    "frame_link": "https://www.etsy.com/listing/4643135973",
+    "postcard_link": "https://www.etsy.com/listing/4643159660"
   },
   {
     "vol": "25",
@@ -222,7 +318,11 @@
     "place_en": "Namsan Park",
     "place_kr": "남산공원",
     "cover": "KPE_Vol25_Postcard_1.jpg",
-    "data": "KPE_Vol25_Showcase.json"
+    "data": "KPE_Vol25_Showcase.json",
+    "buy_link": "https://www.amazon.com/dp/B0HG4N13H2",
+    "audiobook_link": "",
+    "frame_link": "https://www.etsy.com/listing/4643137119",
+    "postcard_link": "https://www.etsy.com/listing/4643160312"
   },
   {
     "vol": "26",
@@ -231,7 +331,11 @@
     "place_en": "Haneul Park",
     "place_kr": "하늘공원",
     "cover": "KPE_Vol26_Postcard_1.jpg",
-    "data": "KPE_Vol26_Showcase.json"
+    "data": "KPE_Vol26_Showcase.json",
+    "buy_link": "https://www.amazon.com/dp/B0HG4X5FLP",
+    "audiobook_link": "",
+    "frame_link": "https://www.etsy.com/listing/4643127234",
+    "postcard_link": "https://www.etsy.com/listing/4643171965"
   },
   {
     "vol": "27",
@@ -240,7 +344,11 @@
     "place_en": "Daeseomun Gate",
     "place_kr": "대서문",
     "cover": "KPE_Vol27_Postcard_1.jpg",
-    "data": "KPE_Vol27_Showcase.json"
+    "data": "KPE_Vol27_Showcase.json",
+    "buy_link": "https://www.amazon.com/dp/B0HG4Q2KSY",
+    "audiobook_link": "",
+    "frame_link": "https://www.etsy.com/listing/4643138689",
+    "postcard_link": "https://www.etsy.com/listing/4643172661"
   },
   {
     "vol": "28",
@@ -249,7 +357,11 @@
     "place_en": "Gijachon Village III",
     "place_kr": "기자촌 III",
     "cover": "KPE_Vol28_Postcard_1.jpg",
-    "data": "KPE_Vol28_Showcase.json"
+    "data": "KPE_Vol28_Showcase.json",
+    "buy_link": "https://www.amazon.com/dp/B0HG4PLFH6",
+    "audiobook_link": "",
+    "frame_link": "https://www.etsy.com/listing/4643139391",
+    "postcard_link": "https://www.etsy.com/listing/4643173311"
   },
   {
     "vol": "29",
@@ -258,7 +370,11 @@
     "place_en": "Geumseonsa Temple",
     "place_kr": "금선사",
     "cover": "KPE_Vol29_Postcard_1.jpg",
-    "data": "KPE_Vol29_Showcase.json"
+    "data": "KPE_Vol29_Showcase.json",
+    "buy_link": "https://www.amazon.com/dp/B0HG4M9KMP",
+    "audiobook_link": "",
+    "frame_link": "https://www.etsy.com/listing/4643129800",
+    "postcard_link": "https://www.etsy.com/listing/4643162846"
   },
   {
     "vol": "30",
@@ -267,6 +383,10 @@
     "place_en": "Changgyeonggung Palace II",
     "place_kr": "창경궁 II",
     "cover": "KPE_Vol30_Postcard_1.jpg",
-    "data": "KPE_Vol30_Showcase.json"
+    "data": "KPE_Vol30_Showcase.json",
+    "buy_link": "https://www.amazon.com/dp/B0HG4PM7HG",
+    "audiobook_link": "",
+    "frame_link": "https://www.etsy.com/listing/4643130388",
+    "postcard_link": "https://www.etsy.com/listing/4643163414"
   }
 ]
